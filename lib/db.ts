@@ -17,7 +17,7 @@ export async function connectDB() {
     };
 
     cached.promise = mongoose
-      .connect(process.env.MONGODB_URI || 'mongodb+srv://sohamkulkarni:hwPK67qU2SwtOUhz@cluster0.bo2ucmj.mongodb.net/empmanage?appName=Cluster0', opts)
+      .connect(process.env.MONGODB_URI || '', opts)
       .then((mongoose) => {
         return mongoose;
       });
